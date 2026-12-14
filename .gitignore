@@ -1,0 +1,20 @@
+# dependencies
+node_modules/
+frontend/node_modules/
+backend/node_modules/
+
+# logs
+*.log
+
+# env files
+.env
+frontend/.env
+backend/.env
+
+# build output
+dist/
+build/
+
+# uploads
+backend/uploads/*
+!backend/uploads/.gitkeep
